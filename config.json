@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatorvpdate",
+        "uuid": 14146432,
+        "checksum": "4jrv3l"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
